@@ -1,8 +1,8 @@
-¡Hola! Soy Federico Fernández 👋
+# ¡Hola! Soy Federico Fernández 👋
 
-Desarrollador Full Stack Junior | Estudiante de DAM
+### Desarrollador Full Stack Junior | Estudiante de DAM
 
-Estoy próximo a finalizar el ciclo de Desarrollo de Aplicaciones Multiplataforma (DAM) y enfocado en seguir creciendo en el ámbito del desarrollo de software.
+Estoy próximo a finalizar el ciclo de **Desarrollo de Aplicaciones Multiplataforma (DAM)** y enfocado en seguir creciendo en el ámbito del desarrollo de software.
 
 Me interesa el desarrollo tanto en el frontend como en el backend. Disfruto construyendo aplicaciones, integrando servicios, trabajando con bases de datos y explorando nuevas tecnologías.
 
